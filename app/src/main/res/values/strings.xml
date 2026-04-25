@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">本地阅读营</string>
+    <string name="add_course">新建课程</string>
+    <string name="empty_courses_message">还没有课程，点击右下角新建</string>
+    <string name="delete_course_title">删除课程</string>
+    <string name="delete_course_message">确定要删除「%1$s」吗？相关课时和资源文件也会被删除。</string>
+    <string name="course_level">Level %1$d</string>
+    <string name="course_progress">进度 %1$d%%</string>
+</resources>
